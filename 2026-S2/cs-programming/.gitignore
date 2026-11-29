@@ -9,6 +9,7 @@
 !/06-collections.md
 !/07-functions.md
 !/08-algorithms.md
+!/08a-search-by-answer.md
 !/report-template/
 /report-template/*
 !/report-template/report.typ
@@ -25,4 +26,5 @@
 !/labs/lab7.md
 !/labs/lab8.md
 !/labs/lab9.md
+!/labs/lab10.md
 /MANIFEST.md
