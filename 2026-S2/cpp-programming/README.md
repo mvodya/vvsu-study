@@ -35,7 +35,7 @@
 - [10 - Последовательные контейнеры](theory/10-sequence-containers.md)
 - [11 - Ассоциативные и hash-контейнеры](theory/11-associative-containers.md)
 - [12 - Стандартные алгоритмы и лямбды](theory/12-algorithms-lambdas.md)
-- 13 - Итераторы, ranges и views - TODO
+- [13 - Итераторы, ranges и views](theory/13-iterators-ranges.md)
 - 14 - Threads - TODO
 - 15 - Синхронизация - TODO
 - 16 - Creational patterns - TODO
