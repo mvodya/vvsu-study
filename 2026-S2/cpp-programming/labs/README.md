@@ -70,7 +70,7 @@
   - [README](11-iterators-ranges/README.md)
   - [PDF](11-iterators-ranges/11-iterators-ranges.pdf)
   - Файлы для лабы
-    - [train.txt](11-iterators-ranges/train.txt)
+    - [replay.txt](11-iterators-ranges/replay.txt)
 
 - [12. Threads](12-concurrency/)
   - [README](12-concurrency/README.md)
