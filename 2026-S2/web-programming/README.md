@@ -36,11 +36,11 @@
 
 [Теория](06-responsive-css.md) \[[CN](06-responsive-css_cn.md)\] // [Лабораторная работа 7](labs/lab7.md) \[[CN](labs/lab7_cn.md)\] - 2 пары
 
-### 8. Проверка доступности страницы
+### 8. Карточка товара на Tailwind CSS
 
-TODO
+[Теория](07-tailwind.md) // [Лабораторная работа 8](labs/lab8.md) - 2 пары
 
-### 9. Tailwind CSS через CDN
+### 9. Проверка доступности страницы
 
 TODO
 
@@ -56,5 +56,5 @@ TODO
 - [04. CSS: базовые стили и оформление элементов](04-css-foundations.md) \[[CN](04-css-foundations_cn.md)\]
 - [05. CSS: построение макета](05-css-layout.md) \[[CN](05-css-layout_cn.md)\]
 - [06. Адаптивная верстка на CSS](06-responsive-css.md) \[[CN](06-responsive-css_cn.md)\]
-- 7.  Доступность веб-интерфейсов - TODO
-- 8.  Tailwind CSS - TODO
+- [07. Tailwind CSS](07-tailwind.md)
+- 8.  Доступность веб-интерфейсов - TODO
