@@ -38,7 +38,7 @@
 
 ### 8. Карточка товара на Tailwind CSS
 
-[Теория](07-tailwind.md) // [Лабораторная работа 8](labs/lab8.md) - 2 пары
+[Теория](07-tailwind.md) \[[CN](07-tailwind_cn.md)\] // [Лабораторная работа 8](labs/lab8.md) \[[CN](labs/lab8_cn.md)\] - 2 пары
 
 ### 9. Проверка доступности страницы
 
@@ -56,5 +56,5 @@ TODO
 - [04. CSS: базовые стили и оформление элементов](04-css-foundations.md) \[[CN](04-css-foundations_cn.md)\]
 - [05. CSS: построение макета](05-css-layout.md) \[[CN](05-css-layout_cn.md)\]
 - [06. Адаптивная верстка на CSS](06-responsive-css.md) \[[CN](06-responsive-css_cn.md)\]
-- [07. Tailwind CSS](07-tailwind.md)
+- [07. Tailwind CSS](07-tailwind.md) \[[CN](07-tailwind_cn.md)\]
 - 8.  Доступность веб-интерфейсов - TODO
