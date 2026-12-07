@@ -10,6 +10,7 @@
 !/07-functions.md
 !/08-algorithms.md
 !/08a-search-by-answer.md
+!/09-data-processing.md
 !/report-template/
 /report-template/*
 !/report-template/report.typ
@@ -27,4 +28,11 @@
 !/labs/lab8.md
 !/labs/lab9.md
 !/labs/lab10.md
+!/labs/lab11.md
+!/labs/lab11-inputs/
+/labs/lab11-inputs/*
+!/labs/lab11-inputs/rocket.txt
+!/labs/lab11-inputs/cat.txt
+!/labs/lab11-inputs/lighthouse.txt
+!/labs/lab11-inputs/secret.txt
 /MANIFEST.md
