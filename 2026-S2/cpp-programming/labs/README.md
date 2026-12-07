@@ -75,6 +75,7 @@
 - [12. Threads](12-concurrency/)
   - [README](12-concurrency/README.md)
   - [PDF](12-concurrency/12-concurrency.pdf)
+  - [Книги для анализа](12-concurrency/books/) - 20 файлов в формате TXT, источники и лицензии указаны в самих файлах
 
 - [13. Синхронизация](13-synchronization/)
   - [README](13-synchronization/README.md)
