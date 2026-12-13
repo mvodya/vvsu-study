@@ -11,6 +11,7 @@
 !/08-algorithms.md
 !/08a-search-by-answer.md
 !/09-data-processing.md
+!/10-files-and-errors.md
 !/report-template/
 /report-template/*
 !/report-template/report.typ
@@ -35,4 +36,5 @@
 !/labs/lab11-inputs/cat.txt
 !/labs/lab11-inputs/lighthouse.txt
 !/labs/lab11-inputs/secret.txt
+!/labs/lab12.md
 /MANIFEST.md
