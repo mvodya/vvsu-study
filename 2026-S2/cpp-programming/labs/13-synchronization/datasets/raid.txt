@@ -1,0 +1,12 @@
+6
+A Red 6 90
+B Red 4 65
+C Red 3 50
+D Blue 5 70
+E Blue 3 40
+F Blue 2 35
+
+Red guard 7 2
+Red thief 5 1
+Blue guard 5 1
+Blue thief 7 1

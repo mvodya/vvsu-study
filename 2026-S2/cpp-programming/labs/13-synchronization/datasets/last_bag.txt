@@ -1,0 +1,5 @@
+1
+A Red 4 50
+
+Red guard 4 1
+Blue thief 4 1

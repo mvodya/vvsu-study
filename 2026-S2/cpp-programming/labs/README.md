@@ -80,6 +80,12 @@
 - [13. Синхронизация](13-synchronization/)
   - [README](13-synchronization/README.md)
   - [PDF](13-synchronization/13-synchronization.pdf)
+  - Файлы для лабы
+    - [warmup.txt](13-synchronization/datasets/warmup.txt) - разминка
+    - [greedy_trap.txt](13-synchronization/datasets/greedy_trap.txt) - выбор набора мешков
+    - [last_bag.txt](13-synchronization/datasets/last_bag.txt) - последний мешок
+    - [raid.txt](13-synchronization/datasets/raid.txt) - встречные налеты
+    - [chaos.txt](13-synchronization/datasets/chaos.txt) - 16 игроков
 
 - [14. Creational patterns](14-creational-patterns/)
   - [README](14-creational-patterns/README.md)

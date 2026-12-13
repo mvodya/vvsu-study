@@ -1,0 +1,6 @@
+3
+A Red 6 90
+B Red 4 65
+C Red 3 50
+
+Red guard 7 1

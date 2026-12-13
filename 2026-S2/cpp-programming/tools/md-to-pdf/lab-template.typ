@@ -49,6 +49,7 @@
   )
 
   set text(font: sans-font, size: 11pt, lang: "ru", fill: rgb("#182033"))
+  set smartquote(enabled: false)
   set par(justify: true, leading: 0.58em)
   set list(indent: 1.25em, body-indent: 0.5em)
   show heading.where(level: 1): it => block(above: 1.0em, below: 0.45em)[

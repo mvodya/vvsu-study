@@ -37,7 +37,7 @@
 - [12 - Стандартные алгоритмы и лямбды](theory/12-algorithms-lambdas.md)
 - [13 - Итераторы, ranges и views](theory/13-iterators-ranges.md)
 - [14 - Потоки](theory/14-concurrency.md)
-- 15 - Синхронизация - TODO
+- [15 - Синхронизация](theory/15-synchronization.md)
 - 16 - Creational patterns - TODO
 - 17 - Behavioral patterns - TODO
 - 18 - Structural patterns - TODO

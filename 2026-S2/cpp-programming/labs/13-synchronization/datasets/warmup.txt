@@ -1,0 +1,8 @@
+4
+A Red 2 30
+B Red 3 40
+C Blue 4 50
+D Blue 3 10
+
+Red guard 5 1
+Blue guard 4 2
