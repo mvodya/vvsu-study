@@ -42,7 +42,7 @@
 
 ### 9. Доступный чек-лист на Tailwind CSS
 
-[Теория](08-accessibility.md) // [Лабораторная работа 9](labs/lab9.md) - 1 пара
+[Теория](08-accessibility.md) \[[CN](08-accessibility_cn.md)\] // [Лабораторная работа 9](labs/lab9.md) \[[CN](labs/lab9_cn.md)\] - 1 пара
 
 ### 10. Лендинг на Tailwind CSS
 
@@ -57,4 +57,4 @@ TODO
 - [05. CSS: построение макета](05-css-layout.md) \[[CN](05-css-layout_cn.md)\]
 - [06. Адаптивная верстка на CSS](06-responsive-css.md) \[[CN](06-responsive-css_cn.md)\]
 - [07. Tailwind CSS](07-tailwind.md) \[[CN](07-tailwind_cn.md)\]
-- [08. Доступность веб-интерфейсов](08-accessibility.md)
+- [08. Доступность веб-интерфейсов](08-accessibility.md) \[[CN](08-accessibility_cn.md)\]
