@@ -1,0 +1,4 @@
+WEAPON rifle
+SCOPE iron
+AMMO standard
+SCOPE x4

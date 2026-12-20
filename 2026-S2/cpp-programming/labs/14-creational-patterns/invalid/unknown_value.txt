@@ -1,0 +1,3 @@
+WEAPON rifle
+AMMO standard
+SCOPE x8

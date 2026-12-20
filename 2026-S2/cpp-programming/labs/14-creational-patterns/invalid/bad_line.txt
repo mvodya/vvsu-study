@@ -1,0 +1,3 @@
+WEAPON rifle
+AMMO standard
+MAGAZINE extended extra

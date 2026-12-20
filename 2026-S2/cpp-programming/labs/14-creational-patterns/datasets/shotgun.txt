@@ -1,0 +1,2 @@
+WEAPON shotgun
+AMMO standard

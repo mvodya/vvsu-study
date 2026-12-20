@@ -90,6 +90,14 @@
 - [14. Creational patterns](14-creational-patterns/)
   - [README](14-creational-patterns/README.md)
   - [PDF](14-creational-patterns/14-creational-patterns.pdf)
+  - [Разбор примеров и расчетов](14-creational-patterns/examples.md)
+  - [Ожидаемый вывод для всех сборок](14-creational-patterns/expected.txt)
+  - [Файлы для испытаний](14-creational-patterns/datasets/)
+    - [pistol.txt](14-creational-patterns/datasets/pistol.txt) и [silent.txt](14-creational-patterns/datasets/silent.txt) - две сборки пистолета
+    - [rifle.txt](14-creational-patterns/datasets/rifle.txt) и [scout.txt](14-creational-patterns/datasets/scout.txt) - очереди и прицел
+    - [shotgun.txt](14-creational-patterns/datasets/shotgun.txt) - пять снарядов за нажатие
+    - [sniper.txt](14-creational-patterns/datasets/sniper.txt) - двойной урон в центре
+  - [Файлы с ошибками](14-creational-patterns/invalid/)
 
 - [15. Behavioral patterns](15-behavioral-patterns/)
   - [README](15-behavioral-patterns/README.md)

@@ -1,0 +1,2 @@
+WEAPON rifle
+AMMO standard

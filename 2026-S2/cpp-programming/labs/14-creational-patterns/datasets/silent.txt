@@ -1,0 +1,4 @@
+MUZZLE suppressor
+MAGAZINE extended
+AMMO standard
+WEAPON pistol

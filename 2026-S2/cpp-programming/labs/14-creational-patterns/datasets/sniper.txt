@@ -1,0 +1,2 @@
+WEAPON sniper
+AMMO standard

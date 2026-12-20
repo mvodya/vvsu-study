@@ -1,0 +1,120 @@
+== pistol.txt ==
+pistol | ammo=standard barrel=standard magazine=standard
+scope=iron muzzle=none
+D=24 M=6 T=1 L=2 S=2
+
+    m  Pulls  Used  Shots  Hits  Reloads   Acc  Damage
+   10     16    16     16    16        2  100%     384
+   50     16    16     16    10        2   62%     240
+  100     16    16     16     6        2   37%     144
+  200     16    16     16     3        2   18%      72
+
+ 10 m    50 m   100 m   200 m
+111..   1....   ..1..   ..1..
+..111   21...   .1...   .....
+.11..   .1+1.   111..   ..+..
+1...1   .....   ....1   .1...
+2211.   .1111   .....   .1...
+Total damage: 840
+
+== rifle.txt ==
+rifle | ammo=standard barrel=standard magazine=standard
+scope=iron muzzle=none
+D=16 M=8 T=2 L=2 S=2
+
+    m  Pulls  Used  Shots  Hits  Reloads   Acc  Damage
+   10      8    22     22    15        2   68%     240
+   50      8    22     22     8        2   36%     128
+  100      8    22     22     3        2   13%      48
+  200      8    22     22     4        2   18%      64
+
+ 10 m    50 m   100 m   200 m
+1.1..   ..1..   .....   .11..
+1..1.   22...   .....   .....
+.12..   .1+.1   2.+..   .1+..
+1....   .....   ....1   .....
+3121.   ....1   .....   .1...
+Total damage: 480
+
+== scout.txt ==
+rifle | ammo=armor_piercing barrel=long magazine=extended
+scope=x4 muzzle=none
+D=22 M=12 T=2 L=2 S=2
+
+    m  Pulls  Used  Shots  Hits  Reloads   Acc  Damage
+   10      8    24     24    15        2   62%     330
+   50      8    24     24    10        2   41%     220
+  100      8    24     24    10        2   41%     220
+  200      8    24     24     7        2   29%     154
+
+ 10 m    50 m   100 m   200 m
+1.1..   .11..   .11..   .11..
+2.1.1   2....   2....   1....
+1.21.   .1+1.   .1+1.   1.+.1
+....1   .....   .....   .1...
+2.11.   .11.2   .11.2   ...1.
+Total damage: 924
+
+== shotgun.txt ==
+shotgun | ammo=standard barrel=standard magazine=standard
+scope=iron muzzle=none
+D=29 M=3 T=3 L=3 S=3
+
+    m  Pulls  Used  Shots  Hits  Reloads   Acc  Damage
+   10      6     6     30    16        1   53%     464
+   50      6     6     30    10        1   33%     290
+  100      6     6     30     8        1   26%     232
+  200      6     6     30     4        1   13%     116
+
+ 10 m    50 m   100 m   200 m
+1....   ..1..   .1...   .1...
+31...   11.1.   2....   .....
+.1+2.   1111.   1.+.1   .1+..
+1....   1...1   .1...   .....
+.1114   .....   .1.1.   1.1..
+Total damage: 1102
+
+== silent.txt ==
+pistol | ammo=standard barrel=standard magazine=extended
+scope=iron muzzle=suppressor
+D=22 M=10 T=1 L=2 S=1
+
+    m  Pulls  Used  Shots  Hits  Reloads   Acc  Damage
+   10     18    18     18    18        1  100%     396
+   50     18    18     18    18        1  100%     396
+  100     18    18     18    10        1   55%     220
+  200     18    18     18     5        1   27%     110
+
+ 10 m    50 m   100 m   200 m
+.....   111..   1....   .1...
+.1.2.   ..111   21...   2....
+.243.   .11..   .1+1.   1.+..
+.24..   1...1   .....   .....
+.....   3212.   .1111   ...1.
+Total damage: 1122
+
+== sniper.txt ==
+sniper | ammo=standard barrel=standard magazine=standard
+scope=iron muzzle=none
+D=75 M=2 T=4 L=4 S=1
+
+    m  Pulls  Used  Shots  Hits  Reloads   Acc  Damage
+   10      4     4      4     4        1  100%     375
+   50      4     4      4     4        1  100%     375
+  100      4     4      4     4        1  100%     300
+  200      4     4      4     1        1   25%      75
+
+ 10 m    50 m   100 m   200 m
+.....   .1...   .....   .....
+.....   .....   1....   .....
+..1..   ..1..   ..+1.   ..+..
+.21..   .....   .....   .....
+.....   11...   ...11   ...1.
+Total damage: 1125
+
+BEST DAMAGE
+ 10 m: shotgun.txt (464)
+ 50 m: silent.txt (396)
+100 m: sniper.txt (300)
+200 m: scout.txt (154)
+Total: sniper.txt (1125)

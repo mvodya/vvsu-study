@@ -1,0 +1,3 @@
+SCOPE x4
+WEAPON shotgun
+AMMO standard

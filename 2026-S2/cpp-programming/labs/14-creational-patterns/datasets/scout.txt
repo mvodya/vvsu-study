@@ -1,0 +1,5 @@
+WEAPON rifle
+BARREL long
+MAGAZINE extended
+SCOPE x4
+AMMO armor_piercing

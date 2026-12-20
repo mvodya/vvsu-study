@@ -1,0 +1,3 @@
+WEAPON pistol
+AMMO standard
+COLOR green
