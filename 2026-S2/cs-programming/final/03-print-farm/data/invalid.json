@@ -1,0 +1,12 @@
+{
+  "printers": [
+    {"id": 1, "size_mm": [200, 180, 150], "materials": ["PLA", "PETG"], "speed_g_h": 120, "rub_min": 2}
+  ],
+  "spools": [
+    {"id": 2, "material": "PLA", "stock_g": 40, "rub_g": 3}
+  ],
+  "orders": [
+    {"id": 2, "name": "Клипса", "size_mm": [40, 32, 10], "material": "PLA", "mass_g": 15, "deadline_min": 20},
+    {"id": 2, "name": "Шестерня", "size_mm": [45, 45, 12], "material": "PLA", "mass_g": 20, "deadline_min": 30}
+  ]
+}

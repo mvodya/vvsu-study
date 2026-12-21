@@ -1,0 +1,10 @@
+{
+  "batch": 650,
+  "shift": 480,
+  "stages": [
+    { "name": "Прошивка", "machines": 3, "minutes": 2 },
+    { "name": "Проверка", "machines": 4, "minutes": 2 },
+    { "name": "Маркировка", "machines": 2, "minutes": 1 }
+  ],
+  "buffers": [1, 4]
+}

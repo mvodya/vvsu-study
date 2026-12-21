@@ -1,0 +1,8 @@
+{
+  "sabre": { "name": "Дорожная сабля", "kind": "weapon", "power": 2, "price": 8 },
+  "pick": { "name": "Боевой клевец", "kind": "weapon", "power": 4, "price": 16 },
+  "coat": { "name": "Стеганка", "kind": "armor", "power": 1, "price": 6 },
+  "mail": { "name": "Кольчуга", "kind": "armor", "power": 3, "price": 16 },
+  "salve": { "name": "Лечебная мазь", "kind": "heal", "power": 12, "price": 4 },
+  "bomb": { "name": "Пороховая бомба", "kind": "bomb", "power": 12, "price": 6 }
+}

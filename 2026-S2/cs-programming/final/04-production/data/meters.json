@@ -1,0 +1,11 @@
+{
+  "batch": 40,
+  "shift": 360,
+  "stages": [
+    { "name": "Монтаж", "machines": 1, "minutes": 7 },
+    { "name": "Пайка", "machines": 2, "minutes": 8 },
+    { "name": "Настройка", "machines": 1, "minutes": 5 },
+    { "name": "Проверка", "machines": 2, "minutes": 6 }
+  ],
+  "buffers": [2, 3, 2]
+}

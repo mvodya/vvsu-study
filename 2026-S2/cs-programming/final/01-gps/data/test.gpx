@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="ВВГУ" xmlns="http://www.topografix.com/GPX/1/1">
+  <trk>
+    <name>Контрольный трек</name>
+    <desc>Синтетический трек для учебной задачи</desc>
+    <trkseg>
+      <trkpt lat="44.0000000" lon="133.0000000"><ele>100.0</ele><time>2026-09-11T23:58:00Z</time></trkpt>
+      <trkpt lat="44.0010000" lon="133.0000000"><ele>108.0</ele><time>2026-09-11T23:59:00Z</time></trkpt>
+      <trkpt lat="44.0010000" lon="133.0000000"><ele>108.0</ele><time>2026-09-11T23:59:30Z</time></trkpt>
+      <trkpt lat="44.0010000" lon="133.0000000"><ele>108.0</ele><time>2026-09-12T00:00:00Z</time></trkpt>
+      <trkpt lat="44.0020000" lon="133.0000000"><ele>112.0</ele><time>2026-09-12T00:01:00Z</time></trkpt>
+      <trkpt lat="45.0020000" lon="133.0000000"><ele>999.0</ele><time>2026-09-12T00:01:30Z</time></trkpt>
+      <trkpt lat="44.0025000" lon="133.0000000"><ele>104.0</ele><time>2026-09-12T00:02:00Z</time></trkpt>
+      <trkpt lat="44.0026000" lon="133.0000000"><ele>15.0</ele><time>2026-09-12T00:02:00Z</time></trkpt>
+      <trkpt lat="44.0030000" lon="133.0000000"><ele>88.0</ele><time>2026-09-12T00:07:01Z</time></trkpt>
+      <trkpt lat="44.0040000" lon="133.0000000"><ele>96.0</ele><time>2026-09-12T00:08:01Z</time></trkpt>
+      <trkpt lat="44.0040000" lon="133.0000000"><ele>96.0</ele><time>2026-09-12T00:08:31Z</time></trkpt>
+    </trkseg>
+  </trk>
+</gpx>

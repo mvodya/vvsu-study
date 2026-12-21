@@ -1,0 +1,65 @@
+{
+  "post": {
+    "name": "Застава",
+    "description": "Хлеба в поселке осталось на неделю, на воротах дежурят даже ночью",
+    "exits": ["ford", "tower"],
+    "enemy": null,
+    "requires": null
+  },
+  "ford": {
+    "name": "Сухой брод",
+    "description": "По дну пересохшей реки тянутся две колеи, одна уходит к каменоломне",
+    "exits": ["post", "wagon", "quarry"],
+    "enemy": "wolf",
+    "requires": null
+  },
+  "wagon": {
+    "name": "Брошенная повозка",
+    "description": "У повозки сломана ось, следы остальных колес исчезают под слоем пепла",
+    "exits": ["ford", "tower", "pass"],
+    "enemy": null,
+    "requires": null
+  },
+  "tower": {
+    "name": "Дозорная башня",
+    "description": "В каменный пол врезана медная карта с номерами всех дорожных столбов",
+    "exits": ["post", "wagon"],
+    "enemy": "kite",
+    "requires": null
+  },
+  "quarry": {
+    "name": "Каменоломня",
+    "description": "Среди обломков старого подъемника виден ящик с клеймом кузницы",
+    "exits": ["ford", "forge"],
+    "enemy": "crab",
+    "requires": null
+  },
+  "forge": {
+    "name": "Кузница",
+    "description": "Кузнец чинит вагонетки и хранит чертежи канатной дороги",
+    "exits": ["quarry", "pass"],
+    "enemy": null,
+    "requires": null
+  },
+  "pass": {
+    "name": "Дымный перевал",
+    "description": "За последним столбом дорога уходит вниз, из ущелья доносится звон бубенцов",
+    "exits": ["wagon", "forge", "station"],
+    "enemy": "ram",
+    "requires": "route"
+  },
+  "station": {
+    "name": "Верхняя станция",
+    "description": "Канат уходит прямо к заставе, в приводе подъемника пустует гнездо шестерни",
+    "exits": ["pass", "camp"],
+    "enemy": "bear",
+    "requires": null
+  },
+  "camp": {
+    "name": "Лагерь каравана",
+    "description": "Обвал отрезал повозкам путь домой, погонщики расчистили узкую тропу над обрывом",
+    "exits": ["station"],
+    "enemy": null,
+    "requires": null
+  }
+}

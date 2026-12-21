@@ -1,0 +1,14 @@
+{
+  "classes": {
+    "guard": { "name": "Страж", "hp": 24, "attack": 5, "defense": 2 },
+    "scout": { "name": "Следопыт", "hp": 21, "attack": 6, "defense": 1 },
+    "smith": { "name": "Молотобоец", "hp": 17, "attack": 8, "defense": 0 }
+  },
+  "enemies": {
+    "wolf": { "name": "Пепельный волк", "hp": 10, "attack": 4, "defense": 1, "xp": 2, "coins": 3 },
+    "kite": { "name": "Черный коршун", "hp": 15, "attack": 5, "defense": 2, "xp": 3, "coins": 4 },
+    "crab": { "name": "Каменный краб", "hp": 22, "attack": 6, "defense": 2, "xp": 5, "coins": 5 },
+    "ram": { "name": "Скальный баран", "hp": 19, "attack": 6, "defense": 3, "xp": 5, "coins": 5 },
+    "bear": { "name": "Седой медведь", "hp": 31, "attack": 7, "defense": 3, "xp": 6, "coins": 6 }
+  }
+}

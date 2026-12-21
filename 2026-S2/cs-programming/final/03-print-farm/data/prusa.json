@@ -1,0 +1,34 @@
+{
+  "printers": [
+    {"id": 1, "size_mm": [180, 180, 180], "materials": ["PLA"], "speed_g_h": 6, "rub_min": 1},
+    {"id": 2, "size_mm": [250, 210, 210], "materials": ["PLA"], "speed_g_h": 7, "rub_min": 2}
+  ],
+  "spools": [
+    {"id": 1, "material": "PLA", "stock_g": 125, "rub_g": 2},
+    {"id": 2, "material": "PLA", "stock_g": 180, "rub_g": 2},
+    {"id": 3, "material": "PLA", "stock_g": 210, "rub_g": 2}
+  ],
+  "orders": [
+    {"id": 1, "name": "3DBenchy_MINI", "size_mm": [51, 51, 48], "material": "PLA", "mass_g": 12, "deadline_min": 2400},
+    {"id": 2, "name": "Buddy_MINI", "size_mm": [31, 52, 51], "material": "PLA", "mass_g": 11, "deadline_min": 2400},
+    {"id": 3, "name": "Nut_MINI", "size_mm": [47, 55, 25], "material": "PLA", "mass_g": 12, "deadline_min": 2400},
+    {"id": 4, "name": "Prusa_MINI", "size_mm": [92, 20, 4], "material": "PLA", "mass_g": 4, "deadline_min": 2400},
+    {"id": 5, "name": "Screw_MINI", "size_mm": [47, 55, 81], "material": "PLA", "mass_g": 21, "deadline_min": 2400},
+    {"id": 6, "name": "Sheep_MINI", "size_mm": [59, 56, 54], "material": "PLA", "mass_g": 18, "deadline_min": 2400},
+    {"id": 7, "name": "Treefrog_MINI", "size_mm": [52, 46, 26], "material": "PLA", "mass_g": 7, "deadline_min": 2400},
+    {"id": 8, "name": "Whistle_MINI", "size_mm": [36, 21, 18], "material": "PLA", "mass_g": 4, "deadline_min": 2400},
+    {"id": 9, "name": "3DHubs_Marvin", "size_mm": [25, 20, 26], "material": "PLA", "mass_g": 4, "deadline_min": 2400},
+    {"id": 10, "name": "Adalinda", "size_mm": [109, 107, 148], "material": "PLA", "mass_g": 71, "deadline_min": 2400},
+    {"id": 11, "name": "Batman", "size_mm": [121, 42, 3], "material": "PLA", "mass_g": 6, "deadline_min": 2400},
+    {"id": 12, "name": "Buddy", "size_mm": [31, 52, 51], "material": "PLA", "mass_g": 13, "deadline_min": 2400},
+    {"id": 13, "name": "Castle", "size_mm": [110, 110, 97], "material": "PLA", "mass_g": 85, "deadline_min": 2400},
+    {"id": 14, "name": "Gear_Bearing", "size_mm": [52, 52, 15], "material": "PLA", "mass_g": 21, "deadline_min": 2400},
+    {"id": 15, "name": "Nefertiti", "size_mm": [64, 98, 128], "material": "PLA", "mass_g": 63, "deadline_min": 2400},
+    {"id": 16, "name": "PrusaBeerOpener", "size_mm": [50, 94, 7], "material": "PLA", "mass_g": 12, "deadline_min": 2400},
+    {"id": 17, "name": "Prusa", "size_mm": [92, 20, 4], "material": "PLA", "mass_g": 5, "deadline_min": 2400},
+    {"id": 18, "name": "Treefrog_variable", "size_mm": [52, 46, 26], "material": "PLA", "mass_g": 7, "deadline_min": 2400},
+    {"id": 19, "name": "Triceratops_Skull", "size_mm": [66, 59, 78], "material": "PLA", "mass_g": 28, "deadline_min": 2400},
+    {"id": 20, "name": "Vase", "size_mm": [60, 60, 153], "material": "PLA", "mass_g": 73, "deadline_min": 2400},
+    {"id": 21, "name": "Whistle", "size_mm": [36, 21, 18], "material": "PLA", "mass_g": 4, "deadline_min": 2400}
+  ]
+}

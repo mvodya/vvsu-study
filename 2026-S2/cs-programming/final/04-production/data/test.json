@@ -1,0 +1,9 @@
+{
+  "batch": 4,
+  "shift": 7,
+  "stages": [
+    { "name": "Монтаж", "machines": 1, "minutes": 1 },
+    { "name": "Контроль", "machines": 1, "minutes": 2 }
+  ],
+  "buffers": [1]
+}

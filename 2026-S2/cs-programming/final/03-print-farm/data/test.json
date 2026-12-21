@@ -1,0 +1,23 @@
+{
+  "printers": [
+    {"id": 2, "size_mm": [240, 200, 180], "materials": ["PLA"], "speed_g_h": 60, "rub_min": 1},
+    {"id": 1, "size_mm": [200, 180, 150], "materials": ["PLA", "PETG"], "speed_g_h": 120, "rub_min": 2}
+  ],
+  "spools": [
+    {"id": 2, "material": "PLA", "stock_g": 40, "rub_g": 3},
+    {"id": 3, "material": "PLA", "stock_g": 22, "rub_g": 4},
+    {"id": 1, "material": "PLA", "stock_g": 40, "rub_g": 2},
+    {"id": 4, "material": "PETG", "stock_g": 50, "rub_g": 3}
+  ],
+  "orders": [
+    {"id": 2, "name": "Клипса", "size_mm": [40, 32, 10], "material": "PLA", "mass_g": 15, "deadline_min": 20},
+    {"id": 1, "name": "Каркас", "size_mm": [150, 200, 180], "material": "PETG", "mass_g": 19, "deadline_min": 15},
+    {"id": 3, "name": "Шестерня", "size_mm": [45, 45, 12], "material": "PLA", "mass_g": 20, "deadline_min": 30},
+    {"id": 5, "name": "Ручка", "size_mm": [98, 18, 26], "material": "PLA", "mass_g": 21, "deadline_min": 45},
+    {"id": 4, "name": "Ролик", "size_mm": [38, 38, 24], "material": "PLA", "mass_g": 20, "deadline_min": 45},
+    {"id": 6, "name": "Опора", "size_mm": [75, 50, 60], "material": "PLA", "mass_g": 45, "deadline_min": 100},
+    {"id": 7, "name": "Линейка", "size_mm": [221, 30, 2], "material": "PETG", "mass_g": 10, "deadline_min": 110},
+    {"id": 8, "name": "Прокладка", "size_mm": [80, 80, 4], "material": "TPU", "mass_g": 10, "deadline_min": 120},
+    {"id": 9, "name": "Крышка", "size_mm": [96, 56, 14], "material": "PLA", "mass_g": 32, "deadline_min": 120}
+  ]
+}

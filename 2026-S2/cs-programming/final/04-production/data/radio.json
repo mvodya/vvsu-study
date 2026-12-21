@@ -1,0 +1,12 @@
+{
+  "batch": 180,
+  "shift": 480,
+  "stages": [
+    { "name": "Нанесение пасты", "machines": 1, "minutes": 1 },
+    { "name": "Монтаж", "machines": 2, "minutes": 4 },
+    { "name": "Пайка", "machines": 2, "minutes": 3 },
+    { "name": "Контроль", "machines": 1, "minutes": 5 },
+    { "name": "Упаковка", "machines": 1, "minutes": 1 }
+  ],
+  "buffers": [8, 4, 6, 3]
+}

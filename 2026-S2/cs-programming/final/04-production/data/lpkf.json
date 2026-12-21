@@ -1,0 +1,12 @@
+{
+  "batch": 1,
+  "shift": 420,
+  "stages": [
+    { "name": "Подготовка слоев", "machines": 1, "minutes": 25 },
+    { "name": "Прессование", "machines": 1, "minutes": 165 },
+    { "name": "Сверление", "machines": 1, "minutes": 33 },
+    { "name": "Металлизация отверстий", "machines": 1, "minutes": 150 },
+    { "name": "Обработка внешних слоев и вырезание платы", "machines": 1, "minutes": 18 }
+  ],
+  "buffers": [1, 1, 1, 1]
+}

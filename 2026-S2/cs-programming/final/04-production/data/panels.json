@@ -1,0 +1,12 @@
+{
+  "batch": 54,
+  "shift": 480,
+  "stages": [
+    { "name": "Электрические испытания", "machines": 1, "minutes": 8 },
+    { "name": "Доставка к фрезерному станку", "machines": 1, "minutes": 1 },
+    { "name": "Фрезеровка контура", "machines": 1, "minutes": 15 },
+    { "name": "Возврат в отдел контроля", "machines": 1, "minutes": 1 },
+    { "name": "Итоговый осмотр", "machines": 1, "minutes": 12 }
+  ],
+  "buffers": [1, 1, 1, 1]
+}
