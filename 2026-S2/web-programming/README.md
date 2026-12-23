@@ -44,9 +44,9 @@
 
 [Теория](08-accessibility.md) \[[CN](08-accessibility_cn.md)\] // [Лабораторная работа 9](labs/lab9.md) \[[CN](labs/lab9_cn.md)\] - 1 пара
 
-### 10. Лендинг на Tailwind CSS
+### 10. Лендинг события на Tailwind CSS
 
-TODO
+[Теория](07-tailwind.md) \[[CN](07-tailwind_cn.md)\] // [Лабораторная работа 10](labs/lab10.md) - 2 пары
 
 ## Теория
 
