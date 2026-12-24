@@ -46,7 +46,7 @@
 
 ### 10. Лендинг события на Tailwind CSS
 
-[Теория](07-tailwind.md) \[[CN](07-tailwind_cn.md)\] // [Лабораторная работа 10](labs/lab10.md) - 2 пары
+[Теория](07-tailwind.md) \[[CN](07-tailwind_cn.md)\] // [Лабораторная работа 10](labs/lab10.md) \[[CN](labs/lab10_cn.md)\] - 2 пары
 
 ## Теория
 

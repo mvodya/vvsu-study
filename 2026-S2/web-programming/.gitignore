@@ -53,4 +53,5 @@ MANIFEST.md
 !assets/accessibility/*.png
 
 !labs/lab10.md
+!labs/lab10_cn.md
 !assets/lab10/*.png
